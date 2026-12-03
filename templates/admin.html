@@ -1,0 +1,41 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Shop admin</title>
+<style>
+body{font:16px/1.5 system-ui,sans-serif;max-width:860px;margin:0 auto;padding:16px;background:#eef3f9;color:#10213a}
+h1{margin:.8em 0 .3em;font-size:1.4rem}form,details{background:#fff;border:1px solid #d3deec;border-radius:8px;padding:14px;margin:12px 0}
+details form{border:0;padding:0;margin:8px 0}label{display:block;margin:8px 0;font-weight:600;font-size:.9rem}label.c{font-weight:400}
+input:not([type=checkbox]),textarea{display:block;width:100%;padding:9px;border:1px solid #b8c7da;border-radius:6px;font:inherit;margin-top:3px}
+button{background:#1565d8;color:#fff;border:0;border-radius:999px;padding:10px 22px;font-weight:700;cursor:pointer}button.d{background:#b42318}
+summary{cursor:pointer;font-weight:700}.ok{background:#dff3e4;padding:10px;border-radius:6px}nav a{margin-right:16px}
+</style></head><body>
+{% macro f(p=None) %}
+<label>Name<input name="name" value="{{ p.name if p else '' }}" required></label>
+<label>Brand<input name="brand" value="{{ p.brand or '' if p else '' }}"></label>
+<label>Category<input name="category" value="{{ p.category or '' if p else '' }}"></label>
+<label>Price<input name="price" type="number" step="0.01" min="0" value="{{ p.price if p else '' }}"></label>
+<label>Stock quantity<input name="stock" type="number" min="0" value="{{ p.stock if p else '' }}"></label>
+<label>Description<textarea name="description">{{ p.description or '' if p else '' }}</textarea></label>
+<label>Key details<textarea name="details">{{ p.details or '' if p else '' }}</textarea></label>
+<label>Image link<input name="image" value="{{ p.image or '' if p else '' }}"></label>
+<label>Or upload a photo<input type="file" name="photo" accept="image/*"></label>
+<label class="c"><input type="checkbox" name="active" {{ 'checked' if (not p or p.active) else '' }}> Show on website</label>
+{% endmacro %}
+{% for m in get_flashed_messages() %}<p class="ok">{{ m }}</p>{% endfor %}
+{% if login %}
+<h1>Shop admin login</h1>
+<form method="post"><label>Password<input type="password" name="password" required autofocus></label><button>Log in</button></form>
+{% else %}
+<nav><a href="/" target="_blank">View website</a><a href="/admin/logout">Log out</a></nav>
+<h1>Business details</h1>
+<p>These fill the highlighted brackets on your website. Leave a box empty to keep its bracket. Use full links (https://...) for social media.</p>
+<form method="post" action="/admin/settings">
+{% for k in keys %}<label>{{ k.replace('_',' ').capitalize() }}<input name="{{ k }}" value="{{ s.get(k,'') }}"></label>{% endfor %}
+<button>Save details</button></form>
+<h1>Products and stock</h1>
+<details><summary>Add a product</summary><form method="post" action="/admin/product" enctype="multipart/form-data">{{ f() }}<button>Add product</button></form></details>
+{% for p in products %}
+<details><summary>{{ p.name }} - stock {{ p.stock }} - price {{ p.price }}{% if not p.active %} (hidden){% endif %}</summary>
+<form method="post" action="/admin/product/{{ p.id }}" enctype="multipart/form-data">{{ f(p) }}<button>Save changes</button></form>
+<form method="post" action="/admin/delete/{{ p.id }}" onsubmit="return confirm('Delete this product?')"><button class="d">Delete product</button></form></details>
+{% endfor %}
+{% endif %}
+</body></html>

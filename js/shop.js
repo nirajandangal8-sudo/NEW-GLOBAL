@@ -24,8 +24,11 @@ function cardTemplate(product) {
       <div class="cb">
         <small>${product.brand}</small>
         <h3>${product.name}</h3>
-        <p>${product.category === "electronics" ? "Electronic product template" : "Gift product template"}</p>
         <p class="pr">[Confirmed price]</p>
+        <details class="card-description">
+          <summary>${product.category === "electronics" ? "Electronic product template" : "Gift product template"}</summary>
+          <p>[Confirmed full product description]</p>
+        </details>
         <p><small>In stock</small></p>
         <label class="compare-option"><input type="checkbox" data-compare="${product.id}" /> Compare</label>
         <div class="qr"><a class="add" href="#contact-support">Ask a question</a></div>

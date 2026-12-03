@@ -1,0 +1,4 @@
+shop.db
+uploads/
+__pycache__/
+.venv/
