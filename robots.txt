@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: [CONFIRMED_WEBSITE_URL]/sitemap.xml

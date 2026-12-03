@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>NEW GLOBAL ELECTRONIC AND GIFT SHOP</title>
+    <meta
+      name="description"
+      content="Shop electronics and thoughtful gifts from NEW GLOBAL ELECTRONIC AND GIFT SHOP."
+    />
+    <meta name="theme-color" content="#1565d8" />
+    <link rel="canonical" href="[CONFIRMED_WEBSITE_URL]" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="draft">
+      Draft template: every <span class="ph">[highlighted bracket]</span> is a placeholder. Replace
+      it with confirmed business information before launch.
+    </div>
+
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <div class="util">
+      <div class="w">
+        <span
+          ><a href="#about">About us</a><a href="#contact">Contact</a
+          ><a href="#delivery">Delivery</a></span
+        ><span
+          ><a href="#order-status">Track order</a><a href="#recently-viewed">Recently viewed</a
+          ><a href="#catalog" id="wishlist-link"
+            >Wishlist (<span id="wishlist-count">0</span>)</a
+          ></span
+        ><span class="language-currency">
+          <a href="#language" id="language-link">Language</a>
+          <a href="#currency" id="currency-link">Currency</a>
+        </span>
+      </div>
+    </div>
+    <header class="hd">
+      <div class="w hdr">
+        <div class="srch">
+          <select aria-label="Category">
+            <option>All</option></select
+          ><input aria-label="Search" placeholder="Search here…" /><button aria-label="Search">
+            🔍
+          </button>
+        </div>
+        <a class="logo" href="#home"><b>NEW GLOBAL</b><small>ELECTRONIC AND GIFT SHOP</small></a
+        ><!-- Replace this text with your logo image when ready -->
+        <div class="cart">0 item(s) - <span class="ph">[Currency]</span>0.00 🛒</div>
+      </div>
+    </header>
+    <nav class="cats" aria-label="Categories">
+      <a href="#categories">Electronics</a><a href="#categories">Gifts</a
+      ><a href="#categories">Phones</a><a href="#categories">Computers</a
+      ><a href="#categories">Audio</a><a href="#categories">Smart home</a
+      ><a href="#categories">Gift ideas</a><a href="#catalog">Sale</a>
+    </nav>
+
+    <main id="main-content">
+      <section class="hero" id="home">
+        <div class="w hg">
+          <div>
+            <h1>Great tech for you. Thoughtful gifts for everyone else.</h1>
+            <p class="lead">
+              Welcome to NEW GLOBAL ELECTRONIC AND GIFT SHOP. Whether you’re upgrading your own
+              gadgets or hunting for the perfect present, you can find both in one friendly place,
+              with clear product details to help you choose.
+            </p>
+            <a class="btn" href="#catalog">Browse electronics</a
+            ><a class="btn o" href="#catalog">Browse gifts</a>
+            <p class="call">
+              Call or message us:
+              <span class="ph">[Phone / WhatsApp number]</span>
+            </p>
+            <p>
+              <span class="ph">[Delivery or offer headline. Add only once confirmed]</span>
+            </p>
+          </div>
+          <!-- VIDEO SPOT 1: best place for the shop introduction video. Paste an embed such as <iframe src="YOUR_VIDEO_LINK" title="Shop introduction" allowfullscreen></iframe> -->
+          <div class="media">
+            <div>
+              <b>Video spot 1: shop introduction (30 to 60 seconds)</b><br /><span class="ph"
+                >[Paste video embed code or link here]</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="catalog">
+        <div class="w">
+          <h2>Product catalog</h2>
+          <div class="catalog-tools" aria-label="Catalog controls">
+            <label
+              >Category
+              <select id="category-filter">
+                <option value="all">All categories</option>
+                <option value="electronics">Electronics</option>
+                <option value="gifts">Gifts</option>
+              </select>
+            </label>
+            <label
+              >Brand
+              <select id="brand-filter">
+                <option value="all">All brands</option>
+                <option value="brand-placeholder">[Confirmed brand]</option>
+              </select>
+            </label>
+            <label
+              >Maximum price
+              <input id="price-filter" type="number" min="0" placeholder="Any" />
+            </label>
+            <label
+              >Availability
+              <select id="availability-filter">
+                <option value="all">All items</option>
+                <option value="in-stock">In stock</option>
+                <option value="out-of-stock">Out of stock</option>
+              </select>
+            </label>
+            <label
+              >Sort
+              <select id="sort-products">
+                <option value="featured">Featured</option>
+                <option value="price-low">Price: low to high</option>
+                <option value="price-high">Price: high to low</option>
+                <option value="name">Name</option>
+              </select>
+            </label>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Product collections">
+            <button class="on" type="button" role="tab" aria-selected="true">New arrivals</button>
+            <button type="button" role="tab" aria-selected="false">Bestsellers</button>
+            <button type="button" role="tab" aria-selected="false">Sale</button>
+          </div>
+          <p class="catalog-status" id="catalog-status" aria-live="polite"></p>
+          <div class="g5" id="cards"></div>
+          <button class="btn o compare-button" id="compare-button" type="button" disabled>
+            Compare selected (<span id="compare-count">0</span>)
+          </button>
+          <div class="compare-panel" id="compare-panel" hidden>
+            <h3>Product comparison</h3>
+            <div id="compare-results"></div>
+          </div>
+          <p class="note">
+            <b>Owner notes</b>These controls are ready for real product data. Add only confirmed
+            brands, prices, stock statuses and specifications.
+          </p>
+        </div>
+      </section>
+
+      <section id="categories" class="alt">
+        <div class="w side">
+          <aside>
+            <h3>All categories</h3>
+            <ul id="sd"></ul>
+          </aside>
+          <div>
+            <div class="strip">
+              <span class="ph">[Shipping or service message. Add only once confirmed]</span>
+            </div>
+            <h2>Find what you’re looking for</h2>
+            <div class="grid">
+              <div class="box">
+                <h3>Electronics</h3>
+                <p><b>Phones and accessories:</b> cases, chargers and cables.</p>
+                <p><b>Computers and tablets:</b> for work, school and play.</p>
+                <p><b>Audio:</b> headphones, earbuds and speakers.</p>
+                <p><b>Smart home and wearables:</b> gadgets for easier days.</p>
+                <p><b>Cameras, gaming and power:</b> capture, play, stay charged.</p>
+              </div>
+              <div class="box">
+                <h3>Gifts</h3>
+                <p><b>Birthdays and celebrations:</b> ideas for every age.</p>
+                <p><b>Holidays and seasons:</b> something for the occasion.</p>
+                <p><b>Tech gifts:</b> useful gadgets for the person who has everything.</p>
+                <p><b>Home and keepsakes:</b> items made to be treasured.</p>
+                <p><b>Personal touches:</b> thoughtful picks for someone you care about.</p>
+              </div>
+            </div>
+            <p class="note">
+              <b>Owner note</b>These are suggested categories. List one only when you actually stock
+              it.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="why">
+        <div class="w">
+          <h2>Why shop with us</h2>
+          <div class="grid">
+            <div class="box">
+              <h3>Tech and gifts in one place</h3>
+              <p>Pick up a gadget and a present in the same visit.</p>
+            </div>
+            <div class="box">
+              <h3>Clear product information</h3>
+              <p>Each listing is designed to show the details you need before you decide.</p>
+            </div>
+            <div class="box">
+              <h3>Easy to browse</h3>
+              <p>Simple categories help you reach the right product quickly.</p>
+            </div>
+            <div class="box">
+              <h3>Real people to ask</h3>
+              <p>Questions? Reach us at <span class="ph">[contact method]</span>.</p>
+            </div>
+          </div>
+          <p class="note">
+            <b>Owner note</b>Add guarantees, warranties or special services only after you can fully
+            stand behind them.
+          </p>
+        </div>
+      </section>
+
+      <section id="about" class="alt">
+        <div class="w two">
+          <div>
+            <h2>About us</h2>
+            <p>
+              NEW GLOBAL ELECTRONIC AND GIFT SHOP is an online retailer for electronics and gifts.
+              We want shopping to feel simple, whether you know exactly what you need or you’re
+              still looking for ideas.
+            </p>
+            <p>
+              <span class="ph"
+                >[Add your story: when and why you started, who is behind the shop, what you care
+                about]</span
+              >
+            </p>
+            <a class="btn o" href="#contact">Say hello</a>
+          </div>
+          <!-- VIDEO SPOT 2: About Us story video -->
+          <div class="media">
+            <div>
+              <b>Video spot 2: our story</b><br /><span class="ph"
+                >[Paste video embed code or link here]</span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="delivery">
+        <div class="w">
+          <h2>Delivery and orders</h2>
+          <p class="lead">We’ll share the details here once they’re confirmed.</p>
+          <div class="grid" id="dl"></div>
+        </div>
+      </section>
+
+      <section id="payments" class="alt">
+        <div class="w">
+          <h2>Payments</h2>
+          <p class="lead">Accepted payment methods will be listed here once confirmed.</p>
+          <div
+            class="grid"
+            id="pay"
+            style="grid-template-columns: repeat(auto-fit, minmax(170px, 1fr))"
+          ></div>
+          <p class="note">
+            <b>Owner note: setting up secure checkout</b>Use a trusted payment provider’s hosted
+            checkout or payment button, and serve the whole site over HTTPS. Don’t collect or store
+            card numbers on this page or your own server. Once your provider approves your account,
+            paste its checkout link or embed code here:
+            <span class="ph">[Secure checkout link or embed code]</span>. List only the methods you
+            have switched on, then remove this note.
+          </p>
+        </div>
+      </section>
+
+      <section id="visit">
+        <div class="w two">
+          <div>
+            <h2>Where to find us</h2>
+            <p>
+              <b>Address:</b>
+              <span class="ph">[Street address, or “online only” if no public location]</span>
+            </p>
+            <p>
+              <b>Service area:</b>
+              <span class="ph">[Where you serve customers]</span>
+            </p>
+            <p>
+              <b>Directions:</b>
+              <span class="ph">[Directions, parking or pickup instructions, if applicable]</span>
+            </p>
+            <p>
+              <b>Opening hours:</b>
+              <span class="ph">[Hours, if applicable]</span>
+            </p>
+          </div>
+          <!-- Paste your map embed below -->
+          <div class="media">
+            <div><b>Map</b><br /><span class="ph">[Paste map embed code or link here]</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="alt">
+        <div class="w">
+          <h2>Contact us</h2>
+          <p class="lead">
+            Questions about a product, an order or a gift idea? We’d love to hear from you.
+          </p>
+          <div class="grid" id="ct"></div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="w">
+          <h2>Frequently asked questions</h2>
+          <details>
+            <summary>Products: What do you sell?</summary>
+            <p>
+              We sell electronics and gifts. See the catalog for what’s currently listed.
+              <span class="ph">[Add product range details]</span>
+            </p>
+          </details>
+          <details>
+            <summary>Products: Are your items new and genuine?</summary>
+            <p>
+              <span class="ph">[Product condition, sourcing and authenticity statement]</span>
+            </p>
+          </details>
+          <details>
+            <summary>Products: Is a warranty included?</summary>
+            <p><span class="ph">[Warranty terms per product, if any]</span></p>
+          </details>
+          <details>
+            <summary>Orders: How do I place an order?</summary>
+            <p><span class="ph">[Your ordering steps]</span></p>
+          </details>
+          <details>
+            <summary>Orders: Can I change or cancel my order?</summary>
+            <p><span class="ph">[Change and cancellation policy]</span></p>
+          </details>
+          <details>
+            <summary>Delivery: Where do you deliver and how long does it take?</summary>
+            <p><span class="ph">[Delivery areas and timeframes]</span></p>
+          </details>
+          <details>
+            <summary>Delivery: How can I track my order?</summary>
+            <p><span class="ph">[Tracking details]</span></p>
+          </details>
+          <details>
+            <summary>Payments: Which payment methods do you accept?</summary>
+            <p><span class="ph">[Confirmed payment methods]</span></p>
+          </details>
+          <details>
+            <summary>Payments: Is it safe to pay on your site?</summary>
+            <p>
+              <span class="ph">[Describe your secure checkout provider once set up]</span>
+            </p>
+          </details>
+          <details>
+            <summary>Returns: What is your return policy?</summary>
+            <p>
+              <span class="ph">[Return window, conditions and refund process]</span>
+            </p>
+          </details>
+          <details>
+            <summary>Returns: What if my item arrives damaged or isn’t what I ordered?</summary>
+            <p><span class="ph">[Steps and contact method]</span></p>
+          </details>
+        </div>
+      </section>
+
+      <section id="gift-finder" class="alt">
+        <div class="w">
+          <h2>Find the right gift</h2>
+          <form class="gift-form" id="gift-finder-form">
+            <label
+              >Budget
+              <select id="gift-budget">
+                <option value="any">Any budget</option>
+                <option value="small">Budget-friendly</option>
+                <option value="medium">Mid-range</option>
+                <option value="premium">Premium</option>
+              </select>
+            </label>
+            <label
+              >Occasion
+              <select id="gift-occasion">
+                <option value="any">Any occasion</option>
+                <option>Birthday</option>
+                <option>Holiday</option>
+                <option>Thank you</option>
+                <option>Anniversary</option>
+              </select>
+            </label>
+            <label
+              >Recipient
+              <select id="gift-recipient">
+                <option value="any">Anyone</option>
+                <option>Tech enthusiast</option>
+                <option>Student</option>
+                <option>Family</option>
+                <option>Colleague</option>
+              </select>
+            </label>
+            <button class="btn" type="submit">Find a gift</button>
+          </form>
+          <p class="gift-result" id="gift-result" aria-live="polite"></p>
+          <div class="gift-options">
+            <div class="box">
+              <h3>Gift wrapping</h3>
+              <p>Add this option only if wrapping is available.</p>
+            </div>
+            <div class="box">
+              <h3>Gift message</h3>
+              <label class="sr-only" for="gift-message">Gift message</label
+              ><textarea
+                id="gift-message"
+                maxlength="300"
+                placeholder="Write a gift message"
+              ></textarea>
+            </div>
+            <div class="box">
+              <h3>Gift cards</h3>
+              <p><span class="ph">[Confirmed gift-card details]</span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="guides">
+        <div class="w">
+          <h2>Buying guides and seasonal ideas</h2>
+          <div class="grid">
+            <article class="box">
+              <h3>How to choose headphones</h3>
+              <p>A practical guide to fit, sound and intended use.</p>
+            </article>
+            <article class="box">
+              <h3>Gift ideas by budget</h3>
+              <p>Thoughtful options organized by the amount you want to spend.</p>
+            </article>
+            <article class="box">
+              <h3>Seasonal collection</h3>
+              <p><span class="ph">[Confirmed holiday or festival campaign]</span></p>
+            </article>
+            <article class="box">
+              <h3>Video gallery</h3>
+              <p><span class="ph">[Shop introductions and approved demos]</span></p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="recently-viewed" class="alt">
+        <div class="w">
+          <h2>Recently viewed</h2>
+          <div class="g5" id="recently-viewed-products">
+            <p class="empty-state">No products viewed yet.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="order-status" class="alt">
+        <div class="w">
+          <h2>Verify your order</h2>
+          <form class="inline-form" id="order-status-form">
+            <label
+              >Order number<input
+                type="text"
+                name="orderNumber"
+                required
+                placeholder="[Your order number]"
+            /></label>
+            <label
+              >Contact details<input
+                type="text"
+                name="contact"
+                required
+                placeholder="Email or phone"
+            /></label>
+            <button class="btn" type="submit">Check status</button>
+          </form>
+          <p class="form-status" id="order-status-result" aria-live="polite"></p>
+        </div>
+      </section>
+
+      <section id="contact-support">
+        <div class="w">
+          <h2>Help and contact</h2>
+          <div class="grid">
+            <form class="box" id="contact-form">
+              <h3>Send a message</h3>
+              <label>Name<input type="text" name="name" required /></label>
+              <label>Email<input type="email" name="email" required /></label>
+              <label>Message<textarea name="message" required></textarea></label>
+              <button class="btn" type="submit">Send message</button>
+              <p class="form-status" aria-live="polite"></p>
+            </form>
+            <form class="box" id="callback-form">
+              <h3>Request a callback</h3>
+              <label>Phone<input type="tel" name="phone" required /></label>
+              <label
+                >Preferred time<input type="text" name="time" placeholder="e.g. tomorrow afternoon"
+              /></label>
+              <button class="btn" type="submit">Request callback</button>
+              <p class="form-status" aria-live="polite"></p>
+            </form>
+            <div class="box">
+              <h3>Compatibility and specs</h3>
+              <p>Use confirmed specifications and compatible accessories here.</p>
+              <form id="stock-form">
+                <label>Email for stock updates<input type="email" required /></label>
+                <button class="btn o" type="submit">Notify me</button>
+                <p class="form-status" aria-live="polite"></p>
+              </form>
+              <a class="btn o" href="#faq">View shopping FAQ</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="newsletter" class="alt">
+        <div class="w newsletter">
+          <div>
+            <h2>New arrivals and shop updates</h2>
+            <p>Subscribe only after adding your confirmed newsletter provider.</p>
+          </div>
+          <form class="inline-form" id="newsletter-form">
+            <label
+              >Email address<input type="email" name="email" required placeholder="you@example.com"
+            /></label>
+            <button class="btn" type="submit">Subscribe</button>
+            <p class="form-status" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="w">
+          <h2>Ready to start shopping?</h2>
+          <p>Explore the latest listings or send us a question. We’re happy to help.</p>
+          <a class="btn" href="#catalog">Browse electronics</a
+          ><a class="btn" href="#catalog">Browse gifts</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="w">
+        <p>NEW GLOBAL ELECTRONIC AND GIFT SHOP.</p>
+        <nav class="footer-links" aria-label="Policies">
+          <a href="#returns">Returns</a>
+          <a href="#privacy">Privacy</a>
+          <a href="#terms">Terms</a>
+          <a href="#warranty">Warranty</a>
+        </nav>
+        <p><span class="ph">[Confirmed legal and business information]</span></p>
+      </div>
+    </footer>
+
+    <section id="policy-notice" class="policy-notice" aria-label="Legal policies">
+      <div class="w grid">
+        <div class="box" id="returns">
+          <h3>Returns</h3>
+          <p><span class="ph">[Confirmed return policy]</span></p>
+        </div>
+        <div class="box" id="privacy">
+          <h3>Privacy</h3>
+          <p><span class="ph">[Confirmed privacy notice]</span></p>
+        </div>
+        <div class="box" id="terms">
+          <h3>Terms</h3>
+          <p><span class="ph">[Confirmed terms of sale]</span></p>
+        </div>
+        <div class="box" id="warranty">
+          <h3>Warranty</h3>
+          <p><span class="ph">[Confirmed warranty terms]</span></p>
+        </div>
+      </div>
+    </section>
+
+    <aside class="cookie-banner" id="cookie-banner" hidden aria-label="Cookie notice">
+      <p>This optional notice can explain cookies only after the site uses them.</p>
+      <button class="btn" id="accept-cookies" type="button">Accept optional cookies</button>
+      <button class="btn o" id="close-cookies" type="button">Close</button>
+    </aside>
+
+    <a
+      class="chat-button"
+      id="chat-button"
+      href="[CONFIRMED_WHATSAPP_OR_CHAT_URL]"
+      aria-label="Open customer chat"
+      >Chat</a
+    >
+    <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top" hidden>
+      ↑
+    </button>
+
+    <script src="js/shop.js"></script>
+  </body>
+</html>
